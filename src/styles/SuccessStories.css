@@ -1,0 +1,100 @@
+/* Success Stories Section Styles */
+.success-stories {
+  padding: 80px 2rem;
+  background: white;
+}
+
+.success-stories .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.success-stories h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: 700;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.story-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+  padding: 2rem;
+  border-radius: 10px;
+  border-left: 5px solid #667eea;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.15);
+}
+
+.story-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.platform-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.revenue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.story-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 1rem 0;
+  font-weight: 700;
+}
+
+.story-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.view-story {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: color 0.3s;
+}
+
+.view-story:hover {
+  color: #764ba2;
+}
+
+@media (max-width: 768px) {
+  .success-stories {
+    padding: 60px 1rem;
+  }
+
+  .success-stories h2 {
+    font-size: 2rem;
+  }
+
+  .stories-grid {
+    grid-template-columns: 1fr;
+  }
+}

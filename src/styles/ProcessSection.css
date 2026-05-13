@@ -1,0 +1,76 @@
+/* Process Section Styles */
+.process-section {
+  padding: 60px 2rem 40px;
+  background: #f8f6ff;
+}
+
+.process-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.process-label {
+  writing-mode: vertical-lr;
+  text-orientation: upright;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #3f2f8d;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  padding: 1rem 0.9rem;
+  border-radius: 24px;
+  background: rgba(93, 63, 211, 0.08);
+  border-right: 4px solid rgba(93, 63, 211, 0.25);
+}
+
+.process-image-wrap {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 28px;
+  background: white;
+  box-shadow: 0 24px 70px rgba(95, 65, 210, 0.12);
+}
+
+.process-image-wrap img {
+  width: 100%;
+  display: block;
+  height: auto;
+  border-radius: 28px;
+}
+
+@media (max-width: 1024px) {
+  .process-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .process-label {
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    margin: 0 auto 1rem;
+    border-right: none;
+    border-top: 4px solid rgba(93, 63, 211, 0.2);
+    padding: 1rem 0 0;
+    min-height: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .process-section {
+    padding: 40px 1.5rem 30px;
+  }
+
+  .process-image-wrap img {
+    width: 100%;
+    max-width: 100%;
+  }
+}
